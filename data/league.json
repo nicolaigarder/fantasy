@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-07T21:46:39+00:00",
+ "updated": "2026-12-13T02:47:13+00:00",
  "league": {
   "id": 29277,
   "name": "Fyntasy League",
   "scoring": "c"
  },
- "current_event": 14,
- "current_event_finished": true,
+ "current_event": 15,
+ "current_event_finished": false,
  "events": [
   {
    "id": 1,
@@ -77,6 +77,11 @@
    "id": 14,
    "finished": true,
    "deadline": "2026-12-05T11:00:00Z"
+  },
+  {
+   "id": 15,
+   "finished": false,
+   "deadline": "2026-12-12T13:30:00Z"
   }
  ],
  "entries": [
@@ -200,6 +205,11 @@
     "event": 14,
     "points": 29,
     "total": 620
+   },
+   {
+    "event": 15,
+    "points": 22,
+    "total": 642
    }
   ],
   "152742": [
@@ -272,6 +282,11 @@
     "event": 14,
     "points": 38,
     "total": 637
+   },
+   {
+    "event": 15,
+    "points": 4,
+    "total": 641
    }
   ],
   "154329": [
@@ -344,6 +359,11 @@
     "event": 14,
     "points": 52,
     "total": 605
+   },
+   {
+    "event": 15,
+    "points": 23,
+    "total": 628
    }
   ],
   "157999": [
@@ -416,6 +436,11 @@
     "event": 14,
     "points": 43,
     "total": 607
+   },
+   {
+    "event": 15,
+    "points": 6,
+    "total": 613
    }
   ],
   "158578": [
@@ -488,6 +513,11 @@
     "event": 14,
     "points": 61,
     "total": 585
+   },
+   {
+    "event": 15,
+    "points": 34,
+    "total": 619
    }
   ],
   "158858": [
@@ -560,57 +590,62 @@
     "event": 14,
     "points": 21,
     "total": 636
+   },
+   {
+    "event": 15,
+    "points": 13,
+    "total": 649
    }
   ]
  },
  "standings": [
   {
-   "event_total": 38,
+   "event_total": 13,
    "last_rank": 2,
-   "league_entry": 153434,
+   "league_entry": 159571,
    "rank": 1,
    "rank_sort": 1,
-   "total": 637
+   "total": 649
   },
   {
-   "event_total": 21,
-   "last_rank": 1,
-   "league_entry": 159571,
-   "rank": 2,
-   "rank_sort": 2,
-   "total": 636
-  },
-  {
-   "event_total": 29,
+   "event_total": 22,
    "last_rank": 3,
    "league_entry": 151811,
+   "rank": 2,
+   "rank_sort": 2,
+   "total": 642
+  },
+  {
+   "event_total": 4,
+   "last_rank": 1,
+   "league_entry": 153434,
    "rank": 3,
    "rank_sort": 3,
-   "total": 620
+   "total": 641
   },
   {
-   "event_total": 43,
-   "last_rank": 4,
-   "league_entry": 158709,
-   "rank": 4,
-   "rank_sort": 4,
-   "total": 607
-  },
-  {
-   "event_total": 52,
+   "event_total": 23,
    "last_rank": 5,
    "league_entry": 155029,
-   "rank": 5,
-   "rank_sort": 5,
-   "total": 605
+   "rank": 4,
+   "rank_sort": 4,
+   "total": 628
   },
   {
-   "event_total": 61,
+   "event_total": 34,
    "last_rank": 6,
    "league_entry": 159291,
+   "rank": 5,
+   "rank_sort": 5,
+   "total": 619
+  },
+  {
+   "event_total": 6,
+   "last_rank": 4,
+   "league_entry": 158709,
    "rank": 6,
    "rank_sort": 6,
-   "total": 585
+   "total": 613
   }
  ],
  "matches": []
