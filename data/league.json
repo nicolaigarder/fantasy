@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T22:57:26+00:00",
+ "updated": "2026-12-20T23:25:19+00:00",
  "league": {
   "id": 29277,
   "name": "Fyntasy League",
@@ -218,8 +218,8 @@
    },
    {
     "event": 16,
-    "points": 42,
-    "total": 716
+    "points": 78,
+    "total": 752
    }
   ],
   "152742": [
@@ -300,8 +300,8 @@
    },
    {
     "event": 16,
-    "points": 19,
-    "total": 708
+    "points": 48,
+    "total": 737
    }
   ],
   "154329": [
@@ -382,8 +382,8 @@
    },
    {
     "event": 16,
-    "points": 33,
-    "total": 685
+    "points": 49,
+    "total": 701
    }
   ],
   "157999": [
@@ -464,8 +464,8 @@
    },
    {
     "event": 16,
-    "points": 26,
-    "total": 685
+    "points": 57,
+    "total": 716
    }
   ],
   "158578": [
@@ -546,8 +546,8 @@
    },
    {
     "event": 16,
-    "points": 24,
-    "total": 673
+    "points": 43,
+    "total": 692
    }
   ],
   "158858": [
@@ -628,59 +628,59 @@
    },
    {
     "event": 16,
-    "points": 28,
-    "total": 700
+    "points": 50,
+    "total": 722
    }
   ]
  },
  "standings": [
   {
-   "event_total": 42,
+   "event_total": 78,
    "last_rank": 2,
    "league_entry": 151811,
    "rank": 1,
    "rank_sort": 1,
-   "total": 716
+   "total": 752
   },
   {
-   "event_total": 19,
+   "event_total": 48,
    "last_rank": 1,
    "league_entry": 153434,
    "rank": 2,
    "rank_sort": 2,
-   "total": 708
+   "total": 737
   },
   {
-   "event_total": 28,
+   "event_total": 50,
    "last_rank": 3,
    "league_entry": 159571,
    "rank": 3,
    "rank_sort": 3,
-   "total": 700
+   "total": 722
   },
   {
-   "event_total": 26,
+   "event_total": 57,
    "last_rank": 4,
    "league_entry": 158709,
    "rank": 4,
    "rank_sort": 4,
-   "total": 685
+   "total": 716
   },
   {
-   "event_total": 33,
+   "event_total": 49,
    "last_rank": 5,
    "league_entry": 155029,
-   "rank": 4,
+   "rank": 5,
    "rank_sort": 5,
-   "total": 685
+   "total": 701
   },
   {
-   "event_total": 24,
+   "event_total": 43,
    "last_rank": 6,
    "league_entry": 159291,
    "rank": 6,
    "rank_sort": 6,
-   "total": 673
+   "total": 692
   }
  ],
  "matches": []
